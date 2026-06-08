@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/jiamicuisi-a11y?tab=repositories">Open-source tools</a> ·
+  <a href="https://x.com/OneMorecrypot">X / Twitter</a> ·
   <a href="https://github.com/jiamicuisi-a11y/crypto-project-radar-cli">Crypto Radar</a> ·
   <a href="https://github.com/jiamicuisi-a11y/trading-journal-risk-analyzer">Trading Review</a>
 </p>
